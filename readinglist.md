@@ -29,6 +29,7 @@ _"My alma mater was books, a good library... I could spend the rest of my life r
 1. [Lonesome Dove](https://a.co/d/04eo3LY8), by Larry McMurtry
 1. [Macbeth](https://a.co/d/02pHMARG), by William Shakespeare
 1. [Marathon](https://a.co/d/0docCBJl), by Hal Higdon
+1. [Navigating the Chaos](https://www.amazon.com/dp/B0HP3F1XZH?plpRedirect=mhFallback&ref=clp_hp_h_pc), by Paul Krugman
 1. [Night Soldiers](https://a.co/d/0bTeaM85), by Alan Furst
 1. [Prediction Machines](https://www.amazon.com/Prediction-Machines-Economics-Artificial-Intelligence/dp/1633695670/ref=tmm_hrd_swatch_0), by Ajay Agrawal, Joshua Gans, and Avi Goldfarb
 1. [Several Short Sentences About Writing](https://www.amazon.com/Several-Short-Sentences-About-Writing/dp/0307279413/ref=tmm_pap_swatch_0), by Verlyn Klinkenborg
