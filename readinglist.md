@@ -45,6 +45,7 @@ _"My alma mater was books, a good library... I could spend the rest of my life r
 1. [The Quiet American](https://www.amazon.com/Quiet-American-Penguin-Classics-Deluxe/dp/0143039024), by Graham Greene
 1. [The Reverse Centaur's Guide to Life After AI](https://www.amazon.com/dp/037462156X?lv=shuf&channelId=500&plpRedirect=mhFallback), by Cory Doctorow
 1. [The Scaling Era](https://www.amazon.com/Scaling-Era-Oral-History-2019-2025/dp/1953953557), by Dwarkesh Patel
+1. [The Unbearable Lightness of Being](https://www.amazon.com/dp/0061148520?plpRedirect=mhFallback&ref=clp_hp_h_pc&th=1), by Milan Kundera
 1. [Thinking in Systems](https://a.co/d/eoeVs6A), by Donella H. Meadows
 1. [This Way Up](https://a.co/d/0aaHsl7p), by Jay Foreman and Mark Cooper-Jones
 1. [Where Is My Flying Car?](https://www.amazon.com/Where-Flying-Car-Storrs-Hall/dp/1953953182), by J. Storrs Hall
